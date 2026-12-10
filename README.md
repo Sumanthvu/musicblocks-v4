@@ -118,3 +118,6 @@ on a review.
 Thanks also to every contributor who has filed an issue, reviewed a pull request, or shipped
 a fix here. The full list lives on the
 [contributors graph](https://github.com/sugarlabs/musicblocks-v4/graphs/contributors).
+
+
+Music Blocks v4 runs in a web browser.
